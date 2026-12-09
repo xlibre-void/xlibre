@@ -1,6 +1,6 @@
 --- a/src/amdgpu_dri3.c
 +++ b/src/amdgpu_dri3.c
-@@ -737,8 +737,8 @@
+@@ -737,5 +737,5 @@
  static int
 -amdgpu_dri3_get_formats(ScreenPtr screen, unsigned int *num_formats,
 -		    unsigned int **formats)
@@ -8,9 +8,7 @@
 +		    CARD32 **formats)
  {
  	static const uint32_t formats_arr[] = {
- 		/* 32-bit formats */
-@@ -773,13 +773,14 @@
- 		DRM_FORMAT_BGR233,
+@@ -772,10 +772,11 @@
  	};
 -	unsigned int count = sizeof(formats_arr) / sizeof(formats_arr[0]);
 +	CARD32 count = sizeof(formats_arr) / sizeof(formats_arr[0]);
