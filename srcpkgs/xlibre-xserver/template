@@ -1,7 +1,7 @@
 # Template file for 'xlibre-xserver'
 
 pkgname=xlibre-xserver
-version=25.1.11
+version=25.1.12
 revision=1
 build_style=meson
 configure_args="
@@ -86,7 +86,7 @@ maintainer="Sofiya <sofiya@v.com>"
 license="MIT, BSD-3-Clause"
 homepage="https://x11libre.net/"
 distfiles="https://github.com/X11Libre/xserver/archive/refs/tags/xlibre-xserver-${version}.tar.gz"
-checksum=9696857b273a591d98791060d944b1dad6eb0980cc709fb993db1609fefbece2
+checksum=c4552109287cf827dad4eb048f2aaeee054d4a14b9e65be9a98ee679206b68d3
 provides="
 	xorg-server-${version}_${revision}
 	xserver-abi-extension-10_1

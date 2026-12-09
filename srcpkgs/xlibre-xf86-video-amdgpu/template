@@ -1,7 +1,7 @@
 # Template file for 'xf86-video-amdgpu'
 pkgname=xlibre-xf86-video-amdgpu
 _pkgname=xf86-video-amdgpu
-version=25.0.3
+version=25.1.1
 revision=2
 # build_style=meson
 build_style=gnu-configure
@@ -16,7 +16,7 @@ provides="xf86-video-amdgpu-${version}_${revision}"
 replaces="xf86-video-amdgpu>=0"
 homepage="https://github.com/X11Libre/xf86-video-amdgpu"
 distfiles="https://github.com/X11Libre/${_pkgname}/archive/refs/tags/${pkgname}-${version}.tar.gz"
-checksum=7aee2340914cf84d2ce4ab86ed7866f7b2876090e7f63fe9f5d05e2fb158e805
+checksum=345eba3d701b0dd3be240038ee8c05c7306f19f643c2bd8d08232752862ac264
 
 LDFLAGS="-Wl,-z,lazy"
 
