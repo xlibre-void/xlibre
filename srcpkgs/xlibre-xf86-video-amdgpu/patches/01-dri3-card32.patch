@@ -1,0 +1,28 @@
+--- a/src/amdgpu_dri3.c
++++ b/src/amdgpu_dri3.c
+@@ -736,10 +736,10 @@
+ }
+ static int
+-amdgpu_dri3_get_formats(ScreenPtr screen, unsigned int *num_formats,
+-		    unsigned int **formats)
++amdgpu_dri3_get_formats(ScreenPtr screen, CARD32 *num_formats,
++		    CARD32 **formats)
+ {
+-	static const uint32_t formats_arr[] = {
++	static const CARD32 formats_arr[] = {
+@@ -773,12 +773,12 @@
+ 		DRM_FORMAT_RGB332,
+ 		DRM_FORMAT_BGR233,
+ 	};
+-	unsigned int count = sizeof(formats_arr) / sizeof(formats_arr[0]);
+-	*formats = malloc(count * sizeof(uint32_t));
++	CARD32 count = sizeof(formats_arr) / sizeof(formats_arr[0]);
++	*formats = malloc(count * sizeof(**formats));
+ 	if (!*formats)
+ 		return 0;
+
+-	memcpy(*formats, formats_arr, count * sizeof(uint32_t));
++	memcpy(*formats, formats_arr, count * sizeof(**formats));
+ 	*num_formats = count;
+ 	return count;
+ }
