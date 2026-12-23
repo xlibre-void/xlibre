@@ -2,13 +2,13 @@
 pkgname=xlibre-xf86-video-amdgpu
 _pkgname=xf86-video-amdgpu
 version=25.1.1
-revision=2
+revision=3
 # build_style=meson
 build_style=gnu-configure
 configure_args="--prefix=/usr"
 hostmakedepends="pkg-config xorg-util-macros autoconf automake libtool git gawk"
 makedepends="xlibre-xserver-devel eudev-libudev-devel libpciaccess-devel libdrm-devel pixman-devel MesaLib-devel libXfont2-devel xorg-util-macros xorgproto fakeroot gawk gettext pkgconf mesa"
-depends="virtual?xserver-abi-video-25_1 mesa-dri"
+depends="virtual?xserver-abi-video-28_1 mesa-dri"
 short_desc="XLibre fork of X.Org amdgpu video driver"
 maintainer="Sofiya <sofiya@v.com>"
 license="MIT"

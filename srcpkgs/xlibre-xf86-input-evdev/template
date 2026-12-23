@@ -2,12 +2,12 @@
 pkgname=xlibre-xf86-input-evdev
 _pkgname=xf86-input-evdev
 version=25.0.0
-revision=2
+revision=3
 build_style=gnu-configure
 configure_args="--prefix=/usr"
 hostmakedepends="pkg-config xorg-util-macros autoconf automake libtool git gawk"
 makedepends="xlibre-xserver-devel mtdev-devel libevdev-devel xorgproto fakeroot gawk gettext m4 pkgconf"
-depends="virtual?xserver-abi-input-24_1"
+depends="virtual?xserver-abi-input-26_1"
 short_desc="Xorg event device input driver"
 maintainer="Sofiya <sofiya@v.com>"
 license="MIT"

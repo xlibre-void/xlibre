@@ -89,12 +89,12 @@ distfiles="https://github.com/X11Libre/xserver/archive/refs/tags/xlibre-xserver-
 checksum=c4552109287cf827dad4eb048f2aaeee054d4a14b9e65be9a98ee679206b68d3
 provides="
 	xorg-server-${version}_${revision}
-	xserver-abi-extension-10_1
-	xserver-abi-input-24_1
-	xserver-abi-video-25_1
+	xserver-abi-extension-11_1
+	xserver-abi-input-26_1
+	xserver-abi-video-28_1
 	xf86-video-modesetting-1_1
 "
-# provides="xorg-server-${version}_${revision} xserver-abi-extension-11_1 xserver-abi-input-26_1 xserver-abi-video-28_1 xf86-video-modesetting-1_1"
+# provides="xorg-server-${version}_${revision} xserver-abi-extension-10_1 xserver-abi-input-24_1 xserver-abi-video-25_1 xf86-video-modesetting-1_1"
 replaces="
 	xf86-video-modesetting>=0
 	glamor-egl>=0

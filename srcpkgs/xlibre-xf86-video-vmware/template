@@ -2,12 +2,12 @@
 pkgname=xlibre-xf86-video-vmware
 _pkgname=xf86-video-vmware
 version=25.0.0
-revision=2
+revision=3
 build_style=gnu-configure
 configure_args="--prefix=/usr --enable-vmwarectrl-client"
 hostmakedepends="pkg-config xorg-util-macros autoconf automake libtool git gawk"
 makedepends="xlibre-xserver-devel libdrm-devel MesaLib-devel xorgproto fakeroot gawk gettext pkgconf"
-depends="virtual?xserver-abi-video-25_1 mesa-dri"
+depends="virtual?xserver-abi-video-28_1 mesa-dri"
 short_desc="XLibre fork of X.org vmware video driver"
 maintainer="Sofiya <sofiya@v.com>"
 license="MIT AND X11"
